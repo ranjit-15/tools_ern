@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { SITE_CONFIG, TOOLS } from "@/lib/site-config";
 
 export const metadata: Metadata = {
@@ -32,7 +31,7 @@ export default function AboutPage() {
         <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
           {TOOLS.map((tool) => (
             <li key={tool.slug}>
-              <Link
+              <a
                 href={tool.href}
                 className="block rounded-xl border border-slate-200 dark:border-slate-800 p-3 hover:border-indigo-500 transition-colors"
               >
@@ -42,7 +41,7 @@ export default function AboutPage() {
                 <span className="text-xs text-slate-500 dark:text-slate-400">
                   {tool.description}
                 </span>
-              </Link>
+              </a>
             </li>
           ))}
         </ul>

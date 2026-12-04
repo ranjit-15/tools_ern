@@ -1,5 +1,4 @@
 import React from "react";
-import Link from "next/link";
 import { ShieldCheck, Zap } from "lucide-react";
 import { SITE_CONFIG, TOOLS } from "@/lib/site-config";
 
@@ -11,7 +10,7 @@ export function Footer() {
       <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 md:grid-cols-4">
           <div className="md:col-span-2 space-y-3">
-            <Link
+            <a
               href="/"
               className="inline-flex items-center gap-2 font-bold text-lg text-slate-900 dark:text-white"
             >
@@ -19,7 +18,7 @@ export function Footer() {
                 <Zap className="h-4 w-4" />
               </span>
               <span>{SITE_CONFIG.name}</span>
-            </Link>
+            </a>
             <p className="text-sm text-slate-600 dark:text-slate-400 max-w-md leading-relaxed">
               Fast, free, privacy-first image and creator utilities. Every
               conversion, compression, and generation runs 100% inside your
@@ -38,12 +37,12 @@ export function Footer() {
             <ul className="space-y-2 text-sm">
               {TOOLS.map((tool) => (
                 <li key={tool.slug}>
-                  <Link
+                  <a
                     href={tool.href}
                     className="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
                   >
                     {tool.shortTitle}
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>
@@ -55,36 +54,36 @@ export function Footer() {
             </h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link
+                <a
                   href="/about/"
                   className="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
                 >
                   About Us
-                </Link>
+                </a>
               </li>
               <li>
-                <Link
+                <a
                   href="/contact/"
                   className="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
                 >
                   Contact
-                </Link>
+                </a>
               </li>
               <li>
-                <Link
+                <a
                   href="/privacy-policy/"
                   className="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
                 >
                   Privacy Policy
-                </Link>
+                </a>
               </li>
               <li>
-                <Link
+                <a
                   href="/terms-of-service/"
                   className="text-slate-600 dark:text-slate-400 hover:text-indigo-600 dark:hover:text-indigo-400 transition-colors"
                 >
                   Terms of Service
-                </Link>
+                </a>
               </li>
             </ul>
           </div>

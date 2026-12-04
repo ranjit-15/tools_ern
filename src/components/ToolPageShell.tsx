@@ -1,5 +1,4 @@
 import React from "react";
-import Link from "next/link";
 import { ShieldCheck, Sparkles, CheckCircle2, ArrowRight } from "lucide-react";
 import { AdSlot } from "./AdSlot";
 import { FaqAccordion, type FaqItem } from "./FaqAccordion";
@@ -215,7 +214,7 @@ export function ToolPageShell({
             <ul className="space-y-2">
               {otherTools.map((tool) => (
                 <li key={tool.slug}>
-                  <Link
+                  <a
                     href={tool.href}
                     className="group flex items-center justify-between rounded-xl border border-slate-100 dark:border-slate-800 bg-slate-50/70 dark:bg-slate-950/40 px-3 py-2.5 text-sm hover:border-indigo-300 dark:hover:border-indigo-700 transition-colors"
                   >
@@ -223,7 +222,7 @@ export function ToolPageShell({
                       {tool.shortTitle}
                     </span>
                     <ArrowRight className="h-3.5 w-3.5 text-slate-400 group-hover:text-indigo-500 group-hover:translate-x-0.5 transition-all" />
-                  </Link>
+                  </a>
                 </li>
               ))}
             </ul>

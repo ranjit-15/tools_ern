@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useState, useRef, useEffect } from "react";
-import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { ChevronDown, Menu, X, Zap } from "lucide-react";
 import { SITE_CONFIG, TOOLS } from "@/lib/site-config";
@@ -34,7 +33,7 @@ export function Navbar() {
   return (
     <header className="sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-950/90 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-        <Link
+        <a
           href="/"
           className="flex items-center gap-2 font-bold text-lg tracking-tight text-slate-900 dark:text-white"
         >
@@ -42,7 +41,7 @@ export function Navbar() {
             <Zap className="h-4 w-4" />
           </span>
           <span>{SITE_CONFIG.name}</span>
-        </Link>
+        </a>
 
         {/* Desktop Nav */}
         <nav
@@ -52,7 +51,7 @@ export function Navbar() {
           {TOOLS.slice(0, 4).map((tool) => {
             const active = pathname?.startsWith(`/${tool.slug}`);
             return (
-              <Link
+              <a
                 key={tool.slug}
                 href={tool.href}
                 className={`px-3 py-2 rounded-lg text-sm font-medium transition-colors ${
@@ -62,7 +61,7 @@ export function Navbar() {
                 }`}
               >
                 {tool.shortTitle}
-              </Link>
+              </a>
             );
           })}
 
@@ -85,7 +84,7 @@ export function Navbar() {
             {dropdownOpen && (
               <div className="absolute right-0 mt-2 w-72 rounded-xl border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 shadow-xl p-2 z-50">
                 {TOOLS.map((tool) => (
-                  <Link
+                  <a
                     key={tool.slug}
                     href={tool.href}
                     className="flex items-start justify-between gap-2 rounded-lg px-3 py-2.5 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors"
@@ -101,7 +100,7 @@ export function Navbar() {
                     <span className="shrink-0 rounded bg-indigo-50 dark:bg-indigo-950 px-1.5 py-0.5 text-[10px] font-semibold text-indigo-600 dark:text-indigo-300">
                       {tool.category}
                     </span>
-                  </Link>
+                  </a>
                 ))}
               </div>
             )}
@@ -132,7 +131,7 @@ export function Navbar() {
           {TOOLS.map((tool) => {
             const active = pathname?.startsWith(`/${tool.slug}`);
             return (
-              <Link
+              <a
                 key={tool.slug}
                 href={tool.href}
                 className={`block rounded-lg px-3 py-2 text-sm font-medium ${
@@ -142,7 +141,7 @@ export function Navbar() {
                 }`}
               >
                 {tool.title}
-              </Link>
+              </a>
             );
           })}
         </div>

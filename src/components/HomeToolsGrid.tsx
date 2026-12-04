@@ -1,7 +1,6 @@
 "use client";
 
 import React, { useMemo, useState } from "react";
-import Link from "next/link";
 import {
   ArrowRight,
   FileImage,
@@ -11,6 +10,9 @@ import {
   QrCode,
   Type,
   Search,
+  AlignLeft,
+  CaseSensitive,
+  Code2,
 } from "lucide-react";
 import { TOOLS, type ToolInfo } from "@/lib/site-config";
 
@@ -21,6 +23,9 @@ const TOOL_ICONS: Record<string, React.ReactNode> = {
   "youtube-thumbnail-downloader": <Youtube className="h-5 w-5" />,
   "qr-code-generator": <QrCode className="h-5 w-5" />,
   "fancy-text-generator": <Type className="h-5 w-5" />,
+  "word-counter": <AlignLeft className="h-5 w-5" />,
+  "case-converter": <CaseSensitive className="h-5 w-5" />,
+  "base64-encoder-decoder": <Code2 className="h-5 w-5" />,
 };
 
 const CATEGORIES: Array<"All" | ToolInfo["category"]> = [
@@ -89,7 +94,7 @@ export function HomeToolsGrid() {
       ) : (
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
           {filtered.map((tool) => (
-            <Link
+            <a
               key={tool.slug}
               href={tool.href}
               className="group flex flex-col justify-between rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-6 shadow-sm hover:border-indigo-400 dark:hover:border-indigo-500 hover:shadow-md transition-all"
@@ -115,7 +120,7 @@ export function HomeToolsGrid() {
                 <span>Open Tool</span>
                 <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform" />
               </div>
-            </Link>
+            </a>
           ))}
         </div>
       )}

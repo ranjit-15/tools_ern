@@ -48,7 +48,17 @@ export default function PrivacyPolicyPage() {
         </p>
 
         <h2 className="text-xl font-bold text-slate-900 dark:text-white pt-2">
-          4. Contact
+          4. Website Analytics (Vercel)
+        </h2>
+        <p>
+          We use Vercel Web Analytics to understand aggregate page visits and
+          site usage. Analytics requests are handled by Vercel as our hosting
+          provider. We do not use this tool to collect the contents of text or
+          files entered into the browser-based utilities.
+        </p>
+
+        <h2 className="text-xl font-bold text-slate-900 dark:text-white pt-2">
+          5. Contact
         </h2>
         <p>
           If you have any questions about this Privacy Policy, please contact us

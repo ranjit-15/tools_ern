@@ -11,6 +11,8 @@ The production site URL is `https://toolsern.vercel.app`. This app uses Next.js 
 
 Deploy the `main` branch. Vercel will rebuild when new commits are pushed. Canonical URLs, Open Graph URLs, `sitemap.xml`, and `robots.txt` are generated from `NEXT_PUBLIC_SITE_URL`.
 
+Enable **Web Analytics** in the Vercel project dashboard to start receiving analytics data; the `Analytics` component is included in the root layout.
+
 ## Adsterra ad units
 
 The supplied publisher codes are installed in `src/components/AdSlot.tsx` and `src/app/layout.tsx`:
@@ -27,7 +29,7 @@ After deployment, verify each zone on desktop and mobile using Adsterra's dashbo
 
 ## Project notes
 
-- All six tools are statically exported; image processing runs in the visitor's browser.
+- All nine tools are statically exported; text and image processing runs in the visitor's browser.
 - YouTube thumbnail previews are fetched from YouTube's image host.
 - Sitemap and robots.txt are generated during the Next.js build.
 - Ad placements remain placeholders until publisher snippets and zone details are configured.
