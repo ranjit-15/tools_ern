@@ -13,16 +13,17 @@ Deploy the `main` branch. Vercel will rebuild when new commits are pushed. Canon
 
 ## Adsterra ad units
 
-The source includes reserved placements, but no ads are live until publisher code from the Adsterra dashboard is added. Keep the exact code and zone IDs supplied for your approved domain; snippets are account-specific and cannot be safely fabricated.
+The supplied publisher codes are installed in `src/components/AdSlot.tsx` and `src/app/layout.tsx`:
 
-- **Banner:** paste the responsive banner zone code into `AdSlot` placements marked `top-banner` (`src/components/AdSlot.tsx`). These appear on the homepage and tool pages.
-- **Native Banner:** paste the native zone code into the `action-native` placements. These appear below each tool workspace and on the homepage.
-- **Popunder:** add the Popunder script from Adsterra to the marked Popunder location in `src/app/layout.tsx`.
-- **Social Bar:** add the Social Bar script from Adsterra to the marked Social Bar location in `src/app/layout.tsx`.
-- **Smartlink:** the tool sidebars contain a clearly labeled sponsored link when `NEXT_PUBLIC_ADSTERRA_SMARTLINK_URL` is set to the exact Smartlink URL from your dashboard.
-- **Adult ads:** enable **Show adult ads** in Adsterra's publisher/site ad settings if that is appropriate for your audience. This is an account-side inventory setting, not a separate script format.
+- Popunder runs once per page from the document head.
+- Social Bar runs once per page near the end of the document body.
+- Native Banner runs below each tool workspace and on the homepage.
+- Banner zones are placed in the top banner (728x90), mobile banner (320x50), wide banner (468x60), and tool sidebar (300x250, 160x300, and 160x600) slots.
+- The Smartlink is shown in tool sidebars as a clearly labeled sponsored link.
 
-After adding code, rebuild and inspect the deployed pages on desktop and mobile. Keep the reserved slot heights so ads do not cause large layout shifts. Follow Adsterra's publisher terms and applicable regional rules, including any required notices or age controls.
+Adult inventory is controlled in Adsterra's publisher/site settings. Enable **Show adult ads** there only if appropriate for your audience. It is not a separate script format. Follow Adsterra's publisher terms and applicable regional rules, including any required notices or age controls.
+
+After deployment, verify each zone on desktop and mobile using Adsterra's dashboard. Keep the reserved slot sizes so ads do not cause large layout shifts.
 
 ## Project notes
 

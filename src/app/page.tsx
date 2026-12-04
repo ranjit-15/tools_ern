@@ -45,8 +45,12 @@ export default function HomePage() {
         </div>
       </section>
 
+      <AdSlot id="home-mobile-banner" format="mobile-banner" />
+
       {/* Searchable Tools Grid */}
       <HomeToolsGrid />
+
+      <AdSlot id="home-wide-banner" format="wide-banner" />
 
       {/* Native Ad Slot */}
       <AdSlot id="home-action-native" format="action-native" />

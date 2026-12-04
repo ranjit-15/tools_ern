@@ -58,24 +58,20 @@ export default function RootLayout({
     <html lang="en" className={inter.variable} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
-        {/* ============================================================
-            ADSTERRA GLOBAL SCRIPT PLACEHOLDER — POPUNDER
-            Paste your Adsterra Popunder <script> tag inside <head> below.
-            Example:
-            <script type="text/javascript" src="//plXXXXXXX.profitablecpmrate.com/xx/xx/xx/xxxxxxxxxxxxxxxx.js"></script>
-            ============================================================ */}
+        <script
+          data-cfasync="false"
+          src="https://abscloud.org/1/662759b8963595ecdc42e7e01a6067ee"
+        />
       </head>
       <body className="min-h-screen flex flex-col font-sans antialiased selection:bg-indigo-500 selection:text-white">
         <Navbar />
         <main className="flex-1">{children}</main>
         <Footer />
 
-        {/* ============================================================
-            ADSTERRA GLOBAL SCRIPT PLACEHOLDER — SOCIAL BAR
-            Paste your Adsterra Social Bar <script> tag right before </body>.
-            Example:
-            <script type="text/javascript" src="//plXXXXXXX.profitablecpmrate.com/xx/xx/xx/xxxxxxxxxxxxxxxx.js"></script>
-            ============================================================ */}
+        <script
+          data-cfasync="false"
+          src="https://bauval.org/14/69cd3d3ebfa3c631c30f6ad639b79c51"
+        />
       </body>
     </html>
   );

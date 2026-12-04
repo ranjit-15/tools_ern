@@ -100,6 +100,10 @@ export function ToolPageShell({
         </p>
       </div>
 
+      <div className="mb-5">
+        <AdSlot id={`${slug}-mobile-banner`} format="mobile-banner" />
+      </div>
+
       {/* Main Workspace + Sticky Desktop Sidebar */}
       <div className="grid grid-cols-1 gap-8 lg:grid-cols-[1fr_300px] items-start">
         <div className="min-w-0 space-y-8">
@@ -113,6 +117,7 @@ export function ToolPageShell({
 
           {/* Slot 2: Native Banner directly beneath primary tool action/output */}
           <AdSlot id={`${slug}-action-native`} format="action-native" />
+          <AdSlot id={`${slug}-wide-banner`} format="wide-banner" />
 
           {/* SEO Content Section (300+ words) */}
           <article className="space-y-8 rounded-2xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 p-5 sm:p-8">
@@ -196,6 +201,8 @@ export function ToolPageShell({
         <aside className="space-y-6 lg:sticky lg:top-20">
           {/* Slot 3: 300x250 Sidebar Rectangle */}
           <AdSlot id={`${slug}-sidebar-box`} format="sidebar-box" />
+          <AdSlot id={`${slug}-sidebar-medium`} format="sidebar-medium" />
+          <AdSlot id={`${slug}-sidebar-tall`} format="sidebar-tall" />
 
           {/* Optional clearly labeled publisher Smartlink */}
           <AdSlot id={`${slug}-smartlink`} format="smartlink" />
