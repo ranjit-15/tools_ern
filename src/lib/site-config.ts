@@ -9,12 +9,12 @@ export interface ToolInfo {
 }
 
 export const SITE_CONFIG = {
-  name: "MultieTools",
+  name: "Toolsern",
   tagline: "Free Online Image & Creator Utilities",
   description:
     "100% Free, Private, Browser-Based Online Tools — Your files never leave your device. Convert WebP to PNG, compress images, resize for social media, extract YouTube thumbnails, generate QR codes, and create fancy Unicode text.",
-  url: process.env.NEXT_PUBLIC_SITE_URL || "https://example.com",
-  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "support@example.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL || "https://toolsern.vercel.app",
+  email: process.env.NEXT_PUBLIC_CONTACT_EMAIL || "support@toolsern.vercel.app",
 };
 
 export const TOOLS: ToolInfo[] = [

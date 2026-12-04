@@ -152,7 +152,7 @@ const FONT_STYLES: FontStyle[] = [
 ];
 
 export function FancyTextGeneratorTool() {
-  const [input, setInput] = useState("MultieTools Creator Tools 2026");
+  const [input, setInput] = useState("Toolsern Creator Tools 2026");
   const [copiedKey, setCopiedKey] = useState<string | null>(null);
 
   const styledResults = useMemo(

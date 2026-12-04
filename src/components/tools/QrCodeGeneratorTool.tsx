@@ -9,7 +9,7 @@ type QrMode = "url" | "text" | "wifi";
 
 export function QrCodeGeneratorTool() {
   const [mode, setMode] = useState<QrMode>("url");
-  const [textValue, setTextValue] = useState("https://example.com");
+  const [textValue, setTextValue] = useState("https://toolsern.vercel.app");
   const [wifiSsid, setWifiSsid] = useState("");
   const [wifiPassword, setWifiPassword] = useState("");
   const [wifiEncryption, setWifiEncryption] = useState<"WPA" | "WEP" | "nopass">("WPA");
@@ -23,7 +23,7 @@ export function QrCodeGeneratorTool() {
     if (mode === "wifi") {
       return `WIFI:T:${wifiEncryption};S:${wifiSsid};P:${wifiPassword};;`;
     }
-    return textValue.trim() || "https://example.com";
+    return textValue.trim() || "https://toolsern.vercel.app";
   }, [mode, textValue, wifiEncryption, wifiSsid, wifiPassword]);
 
   const generateQr = useCallback(async () => {
@@ -156,7 +156,7 @@ export function QrCodeGeneratorTool() {
               onChange={(e) => setTextValue(e.target.value)}
               placeholder={
                 mode === "url"
-                  ? "https://example.com"
+                  ? "https://toolsern.vercel.app"
                   : "Enter any text, phone number, or message..."
               }
               className="w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-950 px-4 py-3 text-sm text-slate-900 dark:text-white focus:border-indigo-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/20"
